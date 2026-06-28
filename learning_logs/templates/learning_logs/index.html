@@ -1,0 +1,13 @@
+{% extends 'learning_logs/base.html' %}
+
+{% block content %}
+  <div class='jumbotron'>
+    <h1 class="display-3">Список для вашого читання.</h1>
+
+      <p class="lead">Журнал навчання допомагає вам відстежувати своє навчання з будь-якої теми, яка вас цікавить.</p>
+
+      <a class="btn btn-lg btn-primary" href="{% url 'accounts:register' %}"
+          role="button">Реєстрація &raquo;</a>
+    </div>
+  </div>
+{% endblock content %}
